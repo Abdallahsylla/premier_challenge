@@ -1,0 +1,1 @@
+{"matricule": "2304001429", "nom": "SOUMAH", "prenom": "IBRAHIMA SORY", "promotion": "P17", "licence": "L3", "notes": {"php": 9.6, "oracle": 10.0, "python": 9.0}}
