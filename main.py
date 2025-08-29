@@ -35,7 +35,6 @@ def menu():
                 licence = input("Licence : ").strip()
 
                 notes = {}
-                #print("\n--- Saisie des notes ---")
                 for m in MATIERES:
                     notes[m] = saisir_note(f"Note en {m} : ")
 
@@ -49,7 +48,6 @@ def menu():
                     print("Aucun étudiant trouvé.")
                 else:
                     for etu in etudiants:
-                       # print("-" * 50)
                         print(f"Matricule : {etu.matricule}")
                         print(f"Nom Prénom: {etu.nom} {etu.prenom}")
                         print(f"Promotion : {etu.promotion}")
@@ -57,8 +55,7 @@ def menu():
                         print("Notes     :")
                         for m in MATIERES:
                             print(f"   - {m}: {etu.notes.get(m)}")
-                       # moy = etu.moyenne()
-                       # print(f"Moyenne   : {moy if moy is not None else 'N/A'}")
+                      
 
             case "3":
                 matricule = input("Entrer le matricule : ").strip()
@@ -92,7 +89,7 @@ def menu():
                 if promotion: nouveaux["promotion"] = promotion
                 if licence: nouveaux["licence"] = licence
 
-                #print("\n === Modifier les notes (laisser vide si inchangé) === ")
+
                 notes = {}
                 for m in MATIERES:
                     val = saisir_note(f"Donner la nouvelle note tapez sur entrer pour maintenir la même note  {m} (actuelle: {etu.notes[m]}) : ")

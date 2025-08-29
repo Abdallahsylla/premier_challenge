@@ -44,10 +44,6 @@ class Etudiant:
         if matiere in MATIERES:
             self.notes[matiere] = note
 
-    #def moyenne(self):
-        #valeurs = [v for v in self.notes.values() if isinstance(v, (int, float))]
-        #return round(sum(valeurs) / len(valeurs), 2) if valeurs else None
-
 
 class GestionEtudiants:
     FICHIER = "etudiants.txt"
